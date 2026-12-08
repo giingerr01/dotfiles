@@ -20,7 +20,7 @@ require("lazy").setup({
 		{ import = "mine.plugins" },
 		{ import = "mine.lsp" },
 		{ import = "mine.dap.dap" },
-		{ import = "mine.theme.gruvbox" },
+		{ import = "mine.theme.tokyonight" },
 		{ import = "mine.languages" },
 	},
 
